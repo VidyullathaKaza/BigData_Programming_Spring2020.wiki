@@ -11,7 +11,7 @@ Downloaded in Cloudera
 
 Downloaded in LocalRepository 
 
-## Exercise:
+## Exercise
 
 The following steps were performed to complete the exercise
 
