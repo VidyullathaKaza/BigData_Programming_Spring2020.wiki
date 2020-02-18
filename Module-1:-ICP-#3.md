@@ -32,6 +32,21 @@ The result matrix we are going to get is in the format shown above the row numbe
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%233/Documentation/classes.PNG)
 
+## Procedure
+
+The input we have produced is done mapping with the logic shown below
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%233/Documentation/map.PNG)
+
+The end result is gonna have the format as ordered pairs such as ((i,k),[(M,j,mij),(M,j,mij),......,(N,j,njk),(N,j,njk),.....])
+The reduce phase is gonna take the output from the mapped phase and sorts the matrices and sums up the multiplication value from two pairs provided. And the product Matrix is generated.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%233/Documentation/matrixmain.PNG)
+
+Reduce with the logic shown below
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%233/Documentation/reduce.PNG)
+
 4. Created M and N matrix file, pushed data to file and executed the code.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%233/Documentation/cmd.PNG)
