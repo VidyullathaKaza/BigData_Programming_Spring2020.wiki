@@ -74,8 +74,14 @@ Create Hive Tables and Perform Queries.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%234/Documentation/34.JPG)
 
+**We display the names of the movies which come under the genre Action and Drama. We showing the movies whose genre consists of both Action and Drama.**
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%234/Documentation/35.JPG)
 
+**We give the Movie Id's of the movies whose rating is 5.**
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%234/Documentation/36.JPG)
+
+**We Give the top 11 Action Movie names whose ratings are average based. By using the JOIN operater we are joining movies table on ratings table to give the movie names.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%234/Documentation/37.JPG)
