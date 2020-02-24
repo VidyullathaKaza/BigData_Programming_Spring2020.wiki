@@ -39,25 +39,26 @@ Create Hive Tables and Perform Queries.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%234/Documentation/21.JPG)
 
-**The first query is used to list the total number of medals won by each country in swimming. We are taking the data whose sport is swimming and calculating the sum of medals won by country.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%234/Documentation/22.JPG)
 
-**The second query is used to display real life number of medals India won year wise.We are taking the medals won by India and arranging them year by year and showing the total umber of medals won in that year.**
+**The first query is used to list the total number of medals won by each country in swimming. We are taking the data whose sport is swimming and calculating the sum of medals won by country.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%234/Documentation/23.JPG)
 
-**The third query is used to show the total number of medals each country won display the name along with total medals. We are taking medals won by each country and calculating the total.**
+**The second query is used to display real life number of medals India won year wise.We are taking the medals won by India and arranging them year by year and showing the total umber of medals won in that year.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%234/Documentation/24.JPG)
 
-**The fourth query is used to give us the real life number of gold medals each country won. We are taking Gold medal won by each country and display them country wise.**
+**The third query is used to show the total number of medals each country won display the name along with total medals. We are taking medals won by each country and calculating the total.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%234/Documentation/25.JPG)
 
-**The last query is used to show country that got medals for Shooting by year wise classification. We take out the country who participated in shooting and display the year it won the medal in.**
+**The fourth query is used to give us the real life number of gold medals each country won. We are taking Gold medal won by each country and display them country wise.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%234/Documentation/26.JPG)
+
+**The last query is used to show country that got medals for Shooting by year wise classification. We take out the country who participated in shooting and display the year it won the medal in.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%234/Documentation/27.JPG)
 
