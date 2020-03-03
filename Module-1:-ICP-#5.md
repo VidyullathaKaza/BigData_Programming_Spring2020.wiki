@@ -10,17 +10,31 @@
 
 ### PART-1
 
+
+
+
+
+
 Open My SQL by typing the following command.
 
-List out the databases in the server and create a new database 'db1'.
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/1.PNG)
 
-In the database create a table called acad and put in some values.
-
-Import the table from Mysql to HDFS using the following command.
-
-Dispaly the contents in HDFS.
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/2.PNG)
 
 Export the table from HDFS to Mysql using following command and display the results.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/3.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/4.PNG)
+
+In the database create a table called studentexport and put in some values.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/5.PNG)
+
+Import the table from Mysql to HDFS using the following command and Display the contents in HDFS.
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/6.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/7.PNG)
 
 ### PART-2
 
