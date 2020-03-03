@@ -10,41 +10,46 @@
 
 ### PART-1
 
-
-
-
-
-
-Open My SQL by typing the following command.
+**Open My SQL by typing the following command.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/1.PNG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/2.PNG)
 
-Export the table from HDFS to Mysql using following command and display the results.
+**Export the table from HDFS to Mysql using following command and display the results.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/3.PNG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/4.PNG)
 
-In the database create a table called studentexport and put in some values.
+**In the database create a table called studentexport and put in some values.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/5.PNG)
 
-Import the table from Mysql to HDFS using the following command and Display the contents in HDFS.
+**Import the table from Mysql to HDFS using the following command and Display the contents in HDFS.**
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/6.PNG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/7.PNG)
 
 ### PART-2
 
-Create a table and insert some values into the table and display the contents.
+**Create a table and insert some values into the table and display the contents.**
 
-Create a table in Hive.
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part2-1.PNG)
 
-Export the taable from Mysql to Hive using the following commands
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part2-2.PNG)
 
-Display contents of exported table from hive.
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part2-3.PNG)
+**Create a table in Hive.**
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part2-4.PNG)
+
+**Export the table from Mysql to Hive using the following commands and Display contents of exported table from hive.**
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part2-5.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part2-6.PNG)
+
 
 ### PART-3
 
