@@ -57,9 +57,7 @@ Create a table and load the downloaded data into the table.
 
 Running the word count for the table.
 
-Identifying patterns in the table.
-
-Performing statistics for the table
+Identifying patterns in the table and Performing statistics for the table
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part3-1.PNG)
 
