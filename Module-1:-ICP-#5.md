@@ -61,6 +61,20 @@ Identifying patterns in the table.
 
 Performing statistics for the table
 
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part3-1.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part3-2.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part3-3.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part3-4.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part3-5.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part4-1.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%235/Documentation/Part5-1.PNG)
+
 ### MY LEARNING OUTCOME:
 
 Sqoop is one of the more fascinating tool that I have learning from this ICP.
