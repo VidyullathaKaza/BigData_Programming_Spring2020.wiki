@@ -44,4 +44,6 @@ Film name and genre which consist 'harry'
 
 Query 5:
 
+Films released on date 2004-10-15
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/8.JPG)
