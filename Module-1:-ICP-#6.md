@@ -66,31 +66,31 @@ Open the browser and go to the Solr. Select the collection and load the data
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/223.JPG)
 
-Query -1
+### Query -1
 
 Name, author, price of Sci-Fi genre books
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/224.JPG)
 
-Query-2
+### Query-2
 
 Displaying the books which are in stock.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/225.JPG)
 
-Query-3
+### Query-3
 
 Displaying the books whose author is George R.R. Martin and which are in stock
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/226.JPG)
 
-Query-4
+### Query-4
 
 Details of books whose price is above $6.99 and which are in stock
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/227.JPG)
 
-Query-5
+### Query-5
 
 The books which come under the series A Song of Ice and Fire
 
