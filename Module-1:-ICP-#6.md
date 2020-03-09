@@ -49,3 +49,39 @@ Film name and genre which consist 'harry'
 Films released on date 2004-10-15
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/8.JPG)
+
+## PART-2
+
+### BOOKS DATASET
+
+Download the data set and change the schema.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/221.JPG)
+
+Create collection for loading the data into solr
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/222.JPG)
+
+Open the browser and go to the Solr. Select the collection and load the data
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/223.JPG)
+
+Query -1
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/224.JPG)
+
+Query-2
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/225.JPG)
+
+Query-3
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/226.JPG)
+
+Query-4
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/227.JPG)
+
+Query-5
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%236/Documentation/228.JPG)
