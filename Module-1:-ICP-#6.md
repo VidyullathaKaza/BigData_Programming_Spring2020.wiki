@@ -1,4 +1,6 @@
-## AIM: By using the given data sets performed the 10 queries in the Lucene-Solr by uploading data sets given.
+## AIM: 
+
+By using the given data sets performed the 10 queries in the Lucene-Solr by uploading data sets given.
 
 ## PROCEDURE:
 
