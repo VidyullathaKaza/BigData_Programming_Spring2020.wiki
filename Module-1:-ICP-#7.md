@@ -1,3 +1,3 @@
 
-AIM: Using Cassandra to run queries on data.
+**AIM:** Using Cassandra to run queries on data.
 
