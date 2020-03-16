@@ -1,6 +1,9 @@
 
 **AIM:** Using Cassandra to run queries on data.
 
+**Procedure:**
+
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%237/Documentation/1.png)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%231/ICP%20%237/Documentation/2.png)
