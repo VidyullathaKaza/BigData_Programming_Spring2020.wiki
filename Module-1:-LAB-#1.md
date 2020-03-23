@@ -94,21 +94,21 @@ This jar file executable is run on the input file to get the output. The format 
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/5.png)
 
-The input data file **Sample_Youtube_DataSet.txt** is as follows. The data file has been cleaned. Few columns which were too large and of no use such as related video IDs are removed. The file columns are re-arranged as video ID, category , rating and so on..
-
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/6.png)
 
-The output file HDFS is generated after the jar file has been run with input file. Shows the count of all the categories and their count
+The input data file **Sample_Youtube_DataSet.txt** is as follows. The data file has been cleaned. Few columns which were too large and of no use such as related video IDs are removed. The file columns are re-arranged as video ID, category , rating and so on..
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/7.png)
 
-The data from the output file is taken and sort command is applied on it and first 5 records are printed. This shows the required output for the question
+The output file HDFS is generated after the jar file has been run with input file. Shows the count of all the categories and their count
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/8.png)
 
-The java file for finding out the top 10 rated videos on YouTube is as follows. **YoutubeVideosRatings.java**. The jar is run after maven installation.
+The data from the output file is taken and sort command is applied on it and first 5 records are printed. This shows the required output for the question
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/9.png)
+
+The java file for finding out the top 10 rated videos on YouTube is as follows. **YoutubeVideosRatings.java**. The jar is run after maven installation.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/10.png)
 
