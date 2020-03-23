@@ -8,8 +8,8 @@
 
 * Solr - Upload the document into Solr and explore many ways of querying the data.
 
-PART-1
+**PART-1**
 
-PART-2
+**PART-2**
 
-PART-3
+**PART-3**
