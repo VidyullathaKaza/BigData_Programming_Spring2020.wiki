@@ -76,4 +76,6 @@ The output directory can be seen in HDFS file system. For each pair of friends, 
 
 ### PART-2:
 
+**PROBLEM STATEMENT:** Map reduce functionality applied to analyze YouTube dataset.
+
 ### PART-3:
