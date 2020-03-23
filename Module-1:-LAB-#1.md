@@ -144,3 +144,33 @@ The input **zomato.csv** file is as follows.
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/5.png)
 
 After the data has been loaded onto the table, the following queries can be applied
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq1.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq2.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq3.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq3a.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq4.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq5.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq6a.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq6b.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq7.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq8.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq9a.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq9b.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq10.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq11.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq12.png)
