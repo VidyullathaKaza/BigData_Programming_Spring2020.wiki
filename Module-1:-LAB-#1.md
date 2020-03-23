@@ -257,15 +257,15 @@ The following are the queries executed using select request handler in the query
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/sq9.png)
 
-**Query9:**
+**Query10:**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/sq10.png)
 
-**Query9:**
+**Query11:**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/sq11.png)
 
-**Query9:**
+**Query12:**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/sq12.png)
 
