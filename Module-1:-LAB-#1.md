@@ -1,4 +1,9 @@
 ## OBJECTIVE:
 
-*. To understand and effectively implement map reduce functionality for use cases such as finding common facebook friends and extracting required results from youtube dataset. 
-*. Hive - Store the input data from kaggle into tables using hive commands using complex data types and execute various queries on the dataset. Solr - Upload the document into Solr and explore many ways of querying the data.
+* To understand and effectively implement map reduce functionality for use cases such as finding common Facebook friends
+ 
+* Implement map reduce functionality and extract required results from YouTube dataset. 
+
+* Hive - Store the input data from Kaggle into tables using hive commands and execute various queries on the dataset. 
+
+* Solr - Upload the document into Solr and explore many ways of querying the data.
