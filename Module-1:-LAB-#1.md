@@ -78,21 +78,35 @@ The output directory can be seen in HDFS file system. For each pair of friends, 
 
 **PROBLEM STATEMENT:** Map reduce functionality applied to analyze YouTube dataset.
 
+The java code **YoutubeVideos.java **and the below image shows the code for finding out what are the top 5 categories with maximum number of videos uploaded.
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/1.png)
+
+The Maven clean install is performed in the project directory. After the successful install, the jar file is created in the target directory
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/2.png)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/3.png)
 
+This jar file executable is run on the input file to get the output. The format of the command is as follows** hadoop jar 'jarfile name along with location' 'Classname to run' 'inputfilepath' 'outputfilepath'**
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/4.png)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/5.png)
 
+The input data file **Sample_Youtube_DataSet.txt** is as follows. The data file has been cleaned. Few columns which were too large and of no use such as related video IDs are removed. The file columns are re-arranged as video ID, category , rating and so on..
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/6.png)
+
+The output file HDFS is generated after the jar file has been run with input file. Shows the count of all the categories and their count
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/7.png)
 
+The data from the output file is taken and sort command is applied on it and first 5 records are printed. This shows the required output for the question
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/8.png)
+
+The java file for finding out the top 10 rated videos on YouTube is as follows. **YoutubeVideosRatings.java**. The jar is run after maven installation.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/9.png)
 
@@ -100,7 +114,11 @@ The output directory can be seen in HDFS file system. For each pair of friends, 
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/11.png)
 
+The output HDFS file shows all the aggregate ratings for all the videos in the file.
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/12.png)
+
+The output is sorted and top 10 is printed as follows. **YouTubeTop10Ratings**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/13.png)
 
