@@ -198,3 +198,23 @@ After the data has been loaded onto the table, the following queries can be appl
 **Query12:**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/hq12.png)
+
+## Solr
+
+The document using Solr for indexing and then queried.
+
+The Solr new instance directory is created, and a collection named Zomato is created. In that collection we upload a document which is indexed by Solr Lucene.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/s1.png)
+
+The **Schema.xml** shows the various column ids and the unique Ids that the document contains.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/s2.png)
+
+The data is updated using update request handler.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/s3a.png)
+
+Once the document column ids and the schema.xml file are compatible, the data gets uploaded and indexed. The success message shows this.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/s3b.png)
