@@ -268,3 +268,8 @@ The following are the queries executed using select request handler in the query
 **Query9:**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/sq12.png)
+
+**References:**
+
+* https://acadgild.com/blog/hive-complex-data-types-with-examples
+* https://acadgild.com/blog/hive-beginners-guide
