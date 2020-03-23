@@ -123,3 +123,24 @@ The output is sorted and top 10 is printed as follows. **YouTubeTop10Ratings**
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q2/13.png)
 
 ### PART-3:
+## HIVE
+
+We login to Hive and create database, under which tables can be created. Use database command is used to specify hive to use the database name specified.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/1.png)
+
+Create table Zomato with all the columns from the input data file. The complex data types struct is used for Cuisines, array string for locality and map of string, string for currency. The usage and querying of the data from these complex data fields are shown below. The delimiter '$' in the last row of table creation says, the collections such as arrays, struct are separated by $. And maps keys terminated by ':' says, the map key value pairs are separated.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/2.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/3.png)
+
+The data file is loaded onto the table
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/4.png)
+
+The input **zomato.csv** file is as follows.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q3/5.png)
+
+After the data has been loaded onto the table, the following queries can be applied
