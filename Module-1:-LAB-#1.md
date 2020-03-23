@@ -64,7 +64,7 @@ The input file **Friends.txt** is pushed into HDFS using following commands
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q1/4.png)
 
-**This jar file executable is run on the input file to get the output. The format of the command is as follows hadoop jar 'jarfile name along with location' 'Classname to run' 'inputfilepath' 'outputfilepath'**
+This jar file executable is run on the input file to get the output. The format of the command is as follows **hadoop jar 'jarfile name along with location' 'Classname to run' 'inputfilepath' 'outputfilepath'**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q1/5.png)
 
