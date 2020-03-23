@@ -10,11 +10,11 @@
 
 ### PART-1:
 
-**OBJECTIVE:** MapReduce functionality applied to find Facebook common friends.
+**MapReduce functionality applied to find Facebook common friends.**
 
-**PROBLEM STATEMENT: **Facebook has a list of friends. When a person visits someone's profile, there may be a list of friends that person has in common with the profile being visited. Our goal is to find this list of common friends between two people. MapReduce can be used, so that everyone's common friends can be calculated once a day and those results can be stored for quick lookup.
+**PROBLEM STATEMENT:** Facebook has a list of friends. When a person visits someone's profile, there may be a list of friends that person has in common with the profile being visited. Our goal is to find this list of common friends between two people. MapReduce can be used, so that everyone's common friends can be calculated once a day and those results can be stored for quick lookup.
 
-Explanation:
+**Explanation:**
 
 Consider the following users: A, B, C, D, E
 
@@ -36,7 +36,7 @@ Using MapReduce, we have to figure out the mutual friends so that the output wil
 [ D , E ] --> 	[B, C]
 
 **ALGORITHM**
-The Map reduce diagram is as follows for the problem statement
+The Map Reduce Diagram is as follows for the problem statement
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q1/MapReduceDiagram.png)
 
@@ -58,7 +58,7 @@ The input file **Friends.txt** is pushed into HDFS using following commands
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q1/2.png)
 
-The Maven clean install is performed in the project directory. After the successful install, the jar file is created in the target directory
+**The Maven clean install is performed in the project directory. After the successful install, the jar file is created in the target directory**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q1/3.png)
 
@@ -73,8 +73,6 @@ This jar file executable is run on the input file to get the output. The format 
 The output directory can be seen in HDFS file system. For each pair of friends, common friends are listed. **Output.txt**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-1/Documentation/Q1/7.png)
-
-
 
 ### PART-2:
 
