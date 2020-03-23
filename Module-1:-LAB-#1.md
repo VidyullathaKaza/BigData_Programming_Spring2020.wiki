@@ -1,6 +1,6 @@
 ## OBJECTIVE:
 
-* To understand and effectively implement map reduce functionality for use cases such as finding common Facebook friends
+* To understand and effectively implement map reduce functionality for finding common Facebook friends.
  
 * Implement map reduce functionality and extract required results from YouTube dataset. 
 
