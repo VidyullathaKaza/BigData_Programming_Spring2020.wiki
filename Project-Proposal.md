@@ -18,9 +18,9 @@ Team members had Windows based machines to work. Apache Hadoop was primarily use
 Python, Java
 
 ## Key Components:
-•	Number of tweets used (extracted) - 100,000
+•	**Number of tweets used (extracted) -** 100,000
 
-•	Keywords used - COVID-19, COVID19, covid-19, covid19, corona, CORONA
+•	**Keywords used -** COVID-19, COVID19, covid-19, covid19, corona, CORONA
 
-•	Columns extracted - date, user, is_retweet, is_quoted, text, quoted_text
+•	**Columns extracted -** date, user, is_retweet, is_quoted, text, quoted_text
 
