@@ -19,6 +19,8 @@ Python, Java
 
 ## Key Components:
 •	Number of tweets used (extracted) - 100,000
+
 •	Keywords used - COVID-19, COVID19, covid-19, covid19, corona, CORONA
+
 •	Columns extracted - date, user, is_retweet, is_quoted, text, quoted_text
 
