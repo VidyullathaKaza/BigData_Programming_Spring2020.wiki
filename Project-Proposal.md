@@ -2,11 +2,11 @@
 
 ### TEAM-4
 
-**Vidyullatha Lakshmi Kaza - 8**
+Vidyullatha Lakshmi Kaza - 8
 
-**Aparna Manda – 11**
+Aparna Manda – 11
 
-**Lohitha Yenugu – 19**
+Lohitha Yenugu – 19
 
 ## Overview:
 The initial phase of the project is focused on the collection of “Twitter” data. More than 100,000 tweets have been collected. The hashtags used in these tweets have been filtered through extraction using appropriate code. Along with the extraction, word count is performed identifying the number of times each of the hashtags are used within the tweets. This creates a foundation for the data analysis to be done from the information collected and filtered.
