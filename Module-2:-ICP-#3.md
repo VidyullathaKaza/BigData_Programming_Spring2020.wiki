@@ -16,9 +16,19 @@ The dataset is read using spark.read command along with the header and the data 
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/1.png)
 
+The output is as follows
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/1.png)
 
+2.Save data to file.
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/2.png)
+
+The output is as follows. The output file is also written in csv format and saved in the location specified.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/output.png)
+
+3.Check for Duplicate records in the dataset.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/2.png)
 
