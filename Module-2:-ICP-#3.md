@@ -46,26 +46,38 @@ The output is as follows
 
 5.Use Groupby Query based on treatment.
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/4.png)
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/5.png)
 
 The output is as follows
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/5a.png)
-
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/5a.png)
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/5b.png)
+## Part-2:
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/5b.png)
+1.Apply the basic queries related to Joins and aggregate functions (at least 2)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/6.png)
 
+The output is as follows
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/5b.png)
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/6.png)
+
+2.Write a query to fetch 13th Row in the dataset.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/7.png)
 
+The output is as follows
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/7.png)
 
+## Part –3:(bonus)
+
+1.Write a parseLine method to split the comma-delimited row and create a Data frame.
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/8.png)
+
+The output is as follows
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/8.png)
