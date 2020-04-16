@@ -10,3 +10,42 @@ A DataFrame is a Dataset organized into named columns. It is conceptually equiva
 
 1.Import the dataset and create data frames directly on import. The survey.csv file is the dataset and it is as follows
 
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Survey.png)
+
+The dataset is read using spark.read command along with the header and the data from the file whose path is specified is loaded onto the dataframe.
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/1.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/1.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/2.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/2.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/3.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/3.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/4.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/4.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/5a.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/5a.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/5b.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/5b.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/6.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/6.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/7.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/7.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/8.png)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/8.png)
