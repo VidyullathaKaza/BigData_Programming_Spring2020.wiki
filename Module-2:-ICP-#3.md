@@ -60,7 +60,7 @@ The output is as follows
 
 The output is as follows
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/5b.png)
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/5b.png)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%233/Documentation/ScreenShots/Output/6.png)
 
