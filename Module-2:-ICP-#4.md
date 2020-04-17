@@ -34,30 +34,18 @@ Input : The input is given in console using netstat in TCP port 9999
 
 Output : The output shows that the input words are streamed from console and is counted
 
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%234/Documentation/ScreenShots/10.png)
+
 Bonus : Spark Streaming for Character Frequency using TCP Socket.
 
 Code
 
-Input : The input is given in console using netstat in TCP port 9999
-
-Output : The output shows that the input words are streamed from console and is counted
-
-
-
-
-
-
-
-
-
-
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%234/Documentation/ScreenShots/7.png)
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%234/Documentation/ScreenShots/8.png)
+Input : The input is given in console using netstat in TCP port 9999
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%234/Documentation/ScreenShots/9.png)
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%234/Documentation/ScreenShots/10.png)
+Output : The output shows that the input words are streamed from console and is counted
 
-
-
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%234/Documentation/ScreenShots/8.png)
