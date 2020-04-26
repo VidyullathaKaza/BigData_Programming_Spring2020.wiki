@@ -20,17 +20,31 @@ We can get the scala version when we run : spark-shell command
 
 **_5. Loaded given data, created data frames and executed few commands:_**
 
+## Task
+
 **1. Import the data set as a csv file and create data frames directly on import than create graph out of the data frame created.**
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%235/Documentation/Screenshots/1.PNG)
 
 **2. Concatenate chunks into list & convert to DataFrame.**
 
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%235/Documentation/Screenshots/2.PNG)
+
 **3. Remove Duplicates.**
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%235/Documentation/Screenshots/3.PNG)
 
 **4. Create vertices, Name Columns and Output Dataframes.**
 
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%235/Documentation/Screenshots/4.PNG)
+
 **5.Vertex in-Degree and out-Degree.**
 
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%235/Documentation/Screenshots/5.PNG)
+
 **6.Apply the motif findings.**
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%235/Documentation/Screenshots/6.PNG)
 
 Outputs:
 
