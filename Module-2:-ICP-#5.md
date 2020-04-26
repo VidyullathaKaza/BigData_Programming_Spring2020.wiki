@@ -38,15 +38,15 @@ We can get the scala version when we run : spark-shell command
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%235/Documentation/Screenshots/4.PNG)
 
-**5.Vertex in-Degree and out-Degree.**
+**5. Vertex in-Degree and out-Degree.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%235/Documentation/Screenshots/5.PNG)
 
-**6.Apply the motif findings.**
+**6. Apply the motif findings.**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%235/Documentation/Screenshots/6.PNG)
 
-Outputs:
+## Outputs:
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%235/Documentation/Screenshots/r1.PNG)
 
