@@ -97,3 +97,11 @@ Part-2b
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/13.JPG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/14.JPG)
+
+Part-3
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/3%20%20Twitter%20Streaming%2C%20Word%20Count/1.JPG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/3%20%20Twitter%20Streaming%2C%20Word%20Count/2.JPG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/3%20%20Twitter%20Streaming%2C%20Word%20Count/3.JPG)
