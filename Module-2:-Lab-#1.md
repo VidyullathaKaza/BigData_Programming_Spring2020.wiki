@@ -105,3 +105,25 @@ Part-3
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/3%20%20Twitter%20Streaming%2C%20Word%20Count/2.JPG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/3%20%20Twitter%20Streaming%2C%20Word%20Count/3.JPG)
+
+Part-4
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/11.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/1.JPG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/2.JPG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/3.JPG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/41.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/4.JPG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/51.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/5.JPG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/61.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/6.JPG)
