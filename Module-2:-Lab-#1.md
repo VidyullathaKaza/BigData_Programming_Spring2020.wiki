@@ -166,27 +166,91 @@ DataFrame is created from RDD by specifying the underlying schema.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/14.JPG)
 
-Part-3
+### Comparison of results:
+
+Output is same for both RDD and DataFrames.
+
+For RDD, Schema should be supplied explicitly, where as data frame implicitly extracts the schema from the given data.
+
+For grouping, RDDs are slow and Data frames runs faster.
+
+RDDs works best for low level actions and transformations.
+
+Dataframes are more suited for data with high abstraction.
+
+RDDs can be used for unstructured data, while Dataframes can only be used for structured and semi structured data.
+
+## Part-3: Perform word count on Twitter streaming data
+
+To use Twitter Streaming API, developer account is required which provides the credentials to download real time streaming data.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/3%20%20Twitter%20Streaming%2C%20Word%20Count/1.JPG)
 
+Credentials are passed as arguments.
+
+Stream is created and data is filtered.
+
+Filtered data is divided into words and word count is obtained using Map-reduce algorithm.
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/3%20%20Twitter%20Streaming%2C%20Word%20Count/2.JPG)
+
+**Output:**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/3%20%20Twitter%20Streaming%2C%20Word%20Count/3.JPG)
 
-Part-4
+**Part-4: Spark GraphX**
+
+Wordgame dataset is used for this.
+
+**Input:**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/11.PNG)
 
+### a. Pagerank: Used to find influential vertices and edges in a graph.
+
+Dataset is loaded and vertices and edges are identified.
+
+**Word1 is taken as vertex. **Both word1 and word2 can also be considered as vertices, but due to time constraint, vertices are confined to word1 only.
+
+**Edge is taken as path from word1 as source and word2 as destination.** We are considering only unidirectional edges.
+
+Similarly bidirectional edges can also be considered as edges where source is word2 and destination becomes word1.
+
+**Graph frame is created based on vertices and edges.**
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/1.JPG)
+
+**Schema and vertices output:**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/2.JPG)
 
+**Edges output:**
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/3.JPG)
+
+Pagerank is calculated for the graph frame constructed above.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/41.PNG)
 
+**Page rank output:**
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/4.JPG)
+
+## b. Importance of using Graphx
+
+GraphX is Spark API to implement parallel and iterative graph processing.
+
+It extends Spark RDD to generate a multi-directed graph containing vertices and edges associated with them.
+
+It has several algorithms like Page rank, connected components, triangle count etc for processing the graphs efficiently.
+
+Graph frame is constructed from vertices and edges. Here due to time factor, uni-directed graph is used.
+
+GraphX can also be used to perform computations and implement algorithms on multi-directional graphs as well.
+
+Page rank algorithm is implemented on that graph frame.
+
+GraphX efficiency is comparable with the fast graph systems while preserving the Spark core features like fault tolerance, in-memory computation and flexibility.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/51.PNG)
 
