@@ -206,6 +206,8 @@ Wordgame dataset is used for this.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/11.PNG)
 
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/1.JPG)
+
 ### a. Pagerank: Used to find influential vertices and edges in a graph.
 
 Dataset is loaded and vertices and edges are identified.
@@ -218,23 +220,29 @@ Similarly bidirectional edges can also be considered as edges where source is wo
 
 **Graph frame is created based on vertices and edges.**
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/1.JPG)
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/2.JPG)
 
 **Schema and vertices output:**
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/2.JPG)
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/3.JPG)
 
 **Edges output:**
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/3.JPG)
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/41.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/4.JPG)
 
 Pagerank is calculated for the graph frame constructed above.
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/41.PNG)
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/51.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/5.JPG)
 
 **Page rank output:**
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/4.JPG)
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/61.PNG)
+
+![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/6.JPG)
 
 ## b. Importance of using Graphx
 
@@ -252,10 +260,20 @@ Page rank algorithm is implemented on that graph frame.
 
 GraphX efficiency is comparable with the fast graph systems while preserving the Spark core features like fault tolerance, in-memory computation and flexibility.
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/51.PNG)
+## References:
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/5.JPG)
+https://developer.twitter.com
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/61.PNG)
+https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
 
-![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/4%20%20Graph%20Page%20Rank/6.JPG)
+https://data-flair.training/blogs/apache-spark-rdd-vs-dataframe-vs-dataset/
+
+https://spark.apache.org/docs/latest/graphx-programming-guide.html#pagerank
+
+https://www.toptal.com/apache/apache-spark-streaming-twitter
+
+https://www.programcreek.com/scala/org.apache.spark.streaming.twitter.TwitterUtils
+
+https://www.kaggle.com/anneloes/wordgame
+
+https://www.edureka.co/community/12000/what-the-difference-between-rdd-and-dataframes-apache-spark
