@@ -20,19 +20,23 @@ Intersection of same keys is done and final result is obtained.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/1.%20Facebook%20Mutual%20Friends/2.JPG)
 
+### Demo Input:
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/1.%20Facebook%20Mutual%20Friends/3.JPG)
 
+### Demo Output:
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/1.%20Facebook%20Mutual%20Friends/4.JPG)
 
+### Dataset Input:
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/1.%20Facebook%20Mutual%20Friends/5.JPG)
 
+### Dataset Output:
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/1.%20Facebook%20Mutual%20Friends/6.JPG)
 
-
+Spark code runs more faster than Hadoop Map-reduce code due to in-memory computation.
 
 Part-2
 
