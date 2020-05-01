@@ -58,71 +58,63 @@ FIFA dataset is used to implement this.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/31.PNG)
 
-**2. Goals scored in range of [2,5] by home teams**
-
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/3.JPG)
 
-**3. Finding attendance for current day and maximum attendance of that stadium**
+**2. Goals scored in range of [2,5] by home teams**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/41.PNG)
 
-**4. Left outer join**
-
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/4.JPG)
 
-**5. Pattern matching: playing in finals and homeTeamInitials like 'ITA'**
+**3. Finding attendance for current day and maximum attendance of that stadium**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/51.PNG)
 
-**6. Average goals scored by each team**
-
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/5.JPG)
 
-**7. Performing UNIONALL and displaying row count**
+**4. Left outer join**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/61.PNG)
 
-**8. FULL JOIN**
-
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/6.JPG)
 
-**9. Number of times, when a country scored more than 6 goals.**
+**5. Pattern matching: playing in finals and homeTeamInitials like 'ITA'**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/71.PNG)
 
-**10. Goals scored by countries in particular period**
-
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/7.JPG)
 
-**11. Total goals scored by each country**
+**6. Average goals scored by each team**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/81.PNG)
 
-**c.**
-
-**Queries on Spark RDD's and Spark DataFrame's**
-
-RDD is created and displayed.
-
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/8.JPG)
+
+**7. Performing UNIONALL and displaying row count**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/91.PNG)
 
-DataFrame is created from RDD by specifying the underlying schema.
-
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/9.JPG)
+
+**8. FULL JOIN**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/101.PNG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/10.JPG)
 
+**9. Number of times, when a country scored more than 6 goals.**
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/111.PNG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/11.JPG)
 
+**10. Goals scored by countries in particular period**
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/121.PNG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/12.JPG)
+
+**11. Total goals scored by each country**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/131.PNG)
 
