@@ -1,5 +1,22 @@
-Vidyullatha
+## **PART-1:** Find Facebook mutual friends using Map reduce on Spark.
 
+### Algorithm Implementation:
+
+### Map and reduce functions:
+
+### Map function:
+
+Generates key value pairs.
+
+Person and each friend iterates over the key in sorted manner.
+
+Remaining friends are present in the value.
+
+### Reduce function:
+
+Grouping of keys is done before reduce task.
+
+Intersection of same keys is done and final result is obtained.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/1.%20Facebook%20Mutual%20Friends/2.JPG)
 
