@@ -120,31 +120,47 @@ FIFA dataset is used to implement this.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/10%20queries/13.JPG)
 
-Part-2b
+**c.**
+
+**Queries on Spark RDD's and Spark DataFrame's**
+
+RDD is created and displayed.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/1.JPG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/2.JPG)
 
+DataFrame is created from RDD by specifying the underlying schema.
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/3.JPG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/4.JPG)
+
+**1. Displaying total goals by each nation in descending order**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/5.JPG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/6.JPG)
 
+**2. Displaying the years in which host wins**
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/7.JPG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/8.JPG)
+
+**3. Selecting winners for the years ending with 8**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/9.JPG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/10.JPG)
 
+**4. Displaying the row for a particular year.**
+
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/11.JPG)
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/12.JPG)
+
+**5. Selecting countries who have played more matches**
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/Labs/Lab-2/Documentation/2.%20Spark%20Dataframes/Queries%20on%20RDD%20and%20DataFrame/13.JPG)
 
