@@ -62,7 +62,7 @@ The Label Propagation algorithm (LPA) is a fast algorithm for finding communitie
 
 ## Breadth First Search:
 
-Breadth First Traversal (or Search) for a graph is similar to Breadth First Traversal of a tree (See method 2 of this post). The only catch here is, unlike trees, graphs may contain cycles, so we may come to the same node again. To avoid processing a node more than once, we use a boolean visited array.
+Breadth First Traversal (or Search) for a graph is similar to Breadth First Traversal of a tree (See method 2 of this page). The only catch here is, unlike trees, graphs may contain cycles, so we may come to the same node again. To avoid processing a node more than once, we use a boolean visited array.
 
 ![](https://github.com/VidyullathaKaza/BigData_Programming_Spring2020/blob/master/ICP/Module%20%232/ICP%20%236/Documentation/b4.JPG)
 
